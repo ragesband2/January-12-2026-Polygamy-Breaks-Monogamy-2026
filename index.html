@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Breaks Monogamy 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #e94560, #ff6b6b);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 20px rgba(233, 69, 96, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+        
+        .comparison-table th {
+            background: linear-gradient(135deg, #e94560, #ff6b6b);
+            padding: 20px;
+            text-align: center;
+            font-size: 1.3rem;
+        }
+        
+        .comparison-table td {
+            padding: 20px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            vertical-align: top;
+        }
+        
+        .comparison-table tr:nth-child(even) {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .image-container {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 0;
+        }
+        
+        .image-card {
+            width: 48%;
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .image-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: filter 2s ease, transform 2s ease;
+        }
+        
+        .image-card:hover img {
+            filter: saturate(1.5) hue-rotate(30deg);
+            transform: scale(1.05);
+        }
+        
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            padding: 20px;
+            color: white;
+        }
+        
+        .image-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .clickable-text {
+            cursor: pointer;
+            color: #ff6b6b;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        
+        .clickable-text:hover {
+            background-color: rgba(255, 107, 107, 0.2);
+            transform: scale(1.05);
+        }
+        
+        .clickable-text.active {
+            background-color: rgba(255, 107, 107, 0.4);
+            animation: glow 2s ease-in-out infinite;
+        }
+        
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px rgba(255, 107, 107, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(255, 107, 107, 0.8), 0 0 30px rgba(255, 107, 107, 0.6); }
+            100% { box-shadow: 0 0 5px rgba(255, 107, 107, 0.5); }
+        }
+        
+        .conclusion {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .conclusion h2 {
+            margin-bottom: 20px;
+            color: #ff6b6b;
+        }
+        
+        .voice-indicator {
+            display: inline-block;
+            margin-left: 10px;
+            padding: 3px 8px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .male-voice {
+            background: rgba(64, 169, 255, 0.3);
+        }
+        
+        .female-voice {
+            background: rgba(255, 64, 129, 0.3);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Polygamy Breaks Monogamy 2026</h1>
+            <p class="subtitle">Isang Paghahambing sa Pagitan ng Polygamy at Monogamy</p>
+        </header>
+        
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th width="50%">Polygamy</th>
+                    <th width="50%">Monogamy</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <span class="clickable-text" data-voice="female" data-text="Ang polygamy ay ang pagkakaroon ng higit sa isang asawa sa isang pagkakataon.">
+                            Depinisyon
+                            <span class="voice-indicator female-voice">Babae</span>
+                        </span>
+                        <p>Ang polygamy ay ang pagkakaroon ng higit sa isang asawa sa isang pagkakataon.</p>
+                    </td>
+                    <td>
+                        <span class="clickable-text" data-voice="male" data-text="Ang monogamy ay ang pagkakaroon ng isang asawa lamang sa buong buhay.">
+                            Depinisyon
+                            <span class="voice-indicator male-voice">Lalaki</span>
+                        </span>
+                        <p>Ang monogamy ay ang pagkakaroon ng isang asawa lamang sa buong buhay.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="clickable-text" data-voice="female" data-text="Sa polygamy, madalas nagkakaroon ng kompetisyon at pagseselos sa pagitan ng mga asawa.">
+                            Emosyonal na Epekto
+                            <span class="voice-indicator female-voice">Babae</span>
+                        </span>
+                        <p>Madalas nagkakaroon ng kompetisyon at pagseselos sa pagitan ng mga asawa.</p>
+                    </td>
+                    <td>
+                        <span class="clickable-text" data-voice="male" data-text="Sa monogamy, mas malakas ang tiwala at komprehensyon sa pagitan ng mag-asawa.">
+                            Emosyonal na Epekto
+                            <span class="voice-indicator male-voice">Lalaki</span>
+                        </span>
+                        <p>Mas malakas ang tiwala at komprehensyon sa pagitan ng mag-asawa.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="clickable-text" data-voice="female" data-text="Ang polygamy ay maaaring magdulot ng kahirapan sa pamamahagi ng yaman at atensyon.">
+                            Ekonimikong Epekto
+                            <span class="voice-indicator female-voice">Babae</span>
+                        </span>
+                        <p>Maaaring magdulot ng kahirapan sa pamamahagi ng yaman at atensyon.</p>
+                    </td>
+                    <td>
+                        <span class="clickable-text" data-voice="male" data-text="Sa monogamy, mas madali ang pagplano ng pinansyal para sa pamilya.">
+                            Ekonimikong Epekto
+                            <span class="voice-indicator male-voice">Lalaki</span>
+                        </span>
+                        <p>Mas madali ang pagplano ng pinansyal para sa pamilya.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="clickable-text" data-voice="female" data-text="Sa polygamy, nahahati ang pag-aalaga sa mga bata sa maraming ina.">
+                            Epekto sa mga Bata
+                            <span class="voice-indicator female-voice">Babae</span>
+                        </span>
+                        <p>Nahahati ang pag-aalaga sa mga bata sa maraming ina.</p>
+                    </td>
+                    <td>
+                        <span class="clickable-text" data-voice="male" data-text="Sa monogamy, mas buo at direkta ang pag-aalaga sa mga bata.">
+                            Epekto sa mga Bata
+                            <span class="voice-indicator male-voice">Lalaki</span>
+                        </span>
+                        <p>Mas buo at direkta ang pag-aalaga sa mga bata.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="clickable-text" data-voice="female" data-text="Bagama't sinasabi na ang polygamy ay biblical, ito ay lumabag sa prinsipyo ng pagkakaisa sa pamilya.">
+                            Pananaw na Bibliya
+                            <span class="voice-indicator female-voice">Babae</span>
+                        </span>
+                        <p>Bagama't sinasabi na ito ay biblical, lumabag ito sa prinsipyo ng pagkakaisa sa pamilya.</p>
+                    </td>
+                    <td>
+                        <span class="clickable-text" data-voice="male" data-text="Ayon sa Genesis 2:24, 'Magiging isa ang lalaki at babae', na sumusuporta sa monogamy.">
+                            Pananaw na Bibliya
+                            <span class="voice-indicator male-voice">Lalaki</span>
+                        </span>
+                        <p>Ayon sa Genesis 2:24, "Magiging isa ang lalaki at babae", na sumusuporta sa monogamy.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="image-container">
+            <div class="image-card">
+                <img src="https://picsum.photos/seed/polygamy/600/300.jpg" alt="Polygamy Image">
+                <div class="image-overlay">
+                    <h3 class="image-title">Polygamy</h3>
+                    <p>Isang uri ng relasyon na may maraming komplikasyon</p>
+                </div>
+            </div>
+            <div class="image-card">
+                <img src="https://picsum.photos/seed/monogamy/600/300.jpg" alt="Monogamy Image">
+                <div class="image-overlay">
+                    <h3 class="image-title">Monogamy</h3>
+                    <p>Isang uri ng relasyon na may matatag na pundasyon</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="conclusion">
+            <h2>Konklusyon</h2>
+            <p>
+                <span class="clickable-text" data-voice="male" data-text="Bagama't may mga argumento na sumusuporta sa polygamy, ang monogamy ay nananatiling mas nakatutulong sa pagbuo ng matatag at masaya na pamilya.">
+                    Ang Monogamy ay Mas Mahusay para sa Pamilya
+                    <span class="voice-indicator male-voice">Lalaki</span>
+                </span>
+            </p>
+            <p>
+                <span class="clickable-text" data-voice="female" data-text="Sa monogamy, mas malakas ang pag-ibig, tiwala, at respeto sa pagitan ng mag-asawa, na siyang nagiging pundasyon ng isang matatag na lipunan.">
+                    Ang Monogamy ay Nagtataguyod ng Matatag na Lipunan
+                    <span class="voice-indicator female-voice">Babae</span>
+                </span>
+            </p>
+        </div>
+        
+        <footer>
+            <p>© 2026 Polygamy Breaks Monogamy. Lahat ng karapatan ay nakalaan.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Check if browser supports speech synthesis
+        if ('speechSynthesis' in window) {
+            // Get all clickable text elements
+            const clickableTexts = document.querySelectorAll('.clickable-text');
+            
+            // Add click event to each clickable text
+            clickableTexts.forEach(text => {
+                text.addEventListener('click', function() {
+                    // Get the text to speak and voice type
+                    const textToSpeak = this.getAttribute('data-text');
+                    const voiceType = this.getAttribute('data-voice');
+                    
+                    // Add active class for glow effect
+                    this.classList.add('active');
+                    
+                    // Create a new speech synthesis utterance
+                    const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                    
+                    // Set language to Filipino (Tagalog)
+                    utterance.lang = 'fil-PH';
+                    
+                    // Set voice based on data attribute
+                    if (voiceType === 'male') {
+                        // Try to find a male voice
+                        const voices = speechSynthesis.getVoices();
+                        const maleVoice = voices.find(voice => 
+                            voice.name.includes('Male') || 
+                            voice.name.includes('male') ||
+                            voice.lang.includes('fil')
+                        );
+                        if (maleVoice) utterance.voice = maleVoice;
+                    } else {
+                        // Try to find a female voice
+                        const voices = speechSynthesis.getVoices();
+                        const femaleVoice = voices.find(voice => 
+                            voice.name.includes('Female') || 
+                            voice.name.includes('female') ||
+                            voice.lang.includes('fil')
+                        );
+                        if (femaleVoice) utterance.voice = femaleVoice;
+                    }
+                    
+                    // Set speech rate and pitch
+                    utterance.rate = 0.9;
+                    utterance.pitch = voiceType === 'male' ? 0.8 : 1.0;
+                    
+                    // Speak the text
+                    speechSynthesis.speak(utterance);
+                    
+                    // Remove active class when speech ends
+                    utterance.onend = () => {
+                        this.classList.remove('active');
+                    };
+                });
+            });
+            
+            // Load voices when available
+            speechSynthesis.onvoiceschanged = () => {
+                // Voices are now loaded
+            };
+        } else {
+            console.log('Speech synthesis not supported');
+        }
+    </script>
+</body>
+</html>
